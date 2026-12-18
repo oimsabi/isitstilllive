@@ -1,22 +1,22 @@
 {
-  "timestamp": "18/12/2569 15:14:08",
+  "timestamp": "18/12/2569 22:01:30",
   "results": [
     {
       "name": "Steam Storefront",
       "status": "UP",
-      "latency": 227,
+      "latency": 369,
       "reason": "HTTP 200"
     },
     {
       "name": "Steam CM List (Connection Service)",
       "status": "UP",
-      "latency": 174,
-      "reason": "พบโหนดเซิร์ฟเวอร์ 44 จุด"
+      "latency": 171,
+      "reason": "พบโหนดเซิร์ฟเวอร์ 42 จุด"
     },
     {
       "name": "GitHub Status API",
       "status": "UP",
-      "latency": 150,
+      "latency": 85,
       "reason": "ทุกระบบย่อยปกติ"
     }
   ]
